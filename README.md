@@ -3,7 +3,7 @@
 
   <h1>PocketPlanner</h1>
   <p><b>Your AI-Powered Travel Planning & Safety Companion for Android</b></p>
-  <p>🏆 <i>Recognized as a Top 500 Project at Google Developer Group's AI Riser Vietnam 2026</i> 🏆</p>
+  <p>🏆 <i>Recognized as a Top 500 Project at Google Developer Group's [AI Riser Vietnam 2026](https://rsvp.withgoogle.com/events/airiservietnam?pli=1)</i> 🏆</p>
 
 <br/>
 
